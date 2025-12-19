@@ -1,6 +1,4 @@
 FROM node:20.19-alpine3.22
-# FROM demonstrationorg/dhi-node-tadashi:20.19-alpine3.22-dev
-# FROM tadashi.azurecr.io/dhi-node-tadashi:20.19-alpine3.22-dev
 
 ENV BLUEBIRD_WARNINGS=0 \
  NODE_ENV=production \
