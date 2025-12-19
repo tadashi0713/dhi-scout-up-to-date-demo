@@ -1,4 +1,5 @@
-FROM node:20.19-alpine3.22
+# FROM node:20.19-alpine3.22
+FROM demonstrationorg/dhi-node-tadashi:20.19-alpine3.22-dev@sha256:971fe178c8eba85041477ec9f2ad068edef952fe45055ac5092dd927d5e94cf2
 
 ENV BLUEBIRD_WARNINGS=0 \
  NODE_ENV=production \
