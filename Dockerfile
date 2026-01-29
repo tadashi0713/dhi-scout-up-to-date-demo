@@ -1,4 +1,5 @@
-FROM node:24.13.0-slim
+# FROM node:24.13.0-slim
+FROM dhi.io/node:24.13.0-debian13-dev
 
 ENV BLUEBIRD_WARNINGS=0 \
     NODE_ENV=production \
